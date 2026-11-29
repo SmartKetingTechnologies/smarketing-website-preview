@@ -1,2 +1,3 @@
 User-agent: *
 Allow: /
+Sitemap: https://smartketingtechnologies.github.io/smarketing-website-preview/sitemap.xml
